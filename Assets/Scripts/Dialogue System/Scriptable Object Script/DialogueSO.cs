@@ -187,7 +187,7 @@ public class DialogueSO : ScriptableObject
                 animPath += animPathPart;
             }
 
-            AnimationClip anim = Resources.Load<AnimationClip>(animPath); // 2D/Character Animations/*CharacterName||ObjectName*/*AnimationName*
+            AnimationClip anim = Resources.Load<AnimationClip>(animPath); // 2D/Character Animations/*FolderName*/*AnimationName*
             animations[i] = anim;
         }
 
