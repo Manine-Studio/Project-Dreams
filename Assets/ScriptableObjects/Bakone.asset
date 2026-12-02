@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 303b5f35688ab40459c560b5d4b34fd3, type: 3}
+  m_Name: Bakone
+  m_EditorClassIdentifier: 
+  Dialogue:
+    _PreConditions:
+      _keys: 
+      _values: 
+    _DialogueCSV: {fileID: 4900000, guid: 1a629671cb3f19843bc3316a41b7f118, type: 3}
+    _DialogueParts:
+    - _sName: Caparezza
+      _Sentences:
+      - _sSentence: 'Mi sta accanto un autentico medico, mi dice:'
+        _SFXAudio: {fileID: 0}
+        _sImage:
+        - {fileID: 21300000, guid: 468c0bb6083e97e44ae40545bbe0dce5, type: 3}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 21300000, guid: 02048776fa63b4d49ac0168dc55504ce, type: 3}
+        - {fileID: 0}
+        - {fileID: 21300000, guid: bfb3601a956300f45857e48a6d34a86c, type: 3}
+    - _sName: Medico
+      _Sentences:
+      - _sSentence: Non ti rendi conto che diventi schizofrenico?
+        _SFXAudio: {fileID: 0}
+        _sImage:
+        - {fileID: 21300000, guid: 468c0bb6083e97e44ae40545bbe0dce5, type: 3}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 21300000, guid: 02048776fa63b4d49ac0168dc55504ce, type: 3}
+        - {fileID: 0}
+        - {fileID: 21300000, guid: 58ac3473a28e68e469970547ddcdee47, type: 3}
+    _PostConditions:
+      _keys: 0200000000000000
+      _values: 0300000001000000
+    _HasChoices: 0
+    _DialogueChoices: []
+    _HasSceneChange: 0
+    _TargetSceneName: SampleScene
+    _DialogueMusicBackground: {fileID: 0}
+    _LoopStartingPointInSeconds: 0
+  hasChoices: 0
+  Choices: []
+  hasSceneChange: 0
+  targetSceneName: SampleScene
