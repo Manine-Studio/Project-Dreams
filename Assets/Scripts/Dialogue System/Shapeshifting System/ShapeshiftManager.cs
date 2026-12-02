@@ -20,14 +20,14 @@ namespace Dialogue_System.ShapeshiftingSystem
     [System.Serializable]
     public enum Shape
     {
-        BAKONE,
-        ELEANOR,
-        GATTONE,
-        GASTON,
-        IKE,
-        KERITH,
-        LYNN,
-        RHINA,
-        ULDON,
+        BAKONE,  // 0
+        ELEANOR, // 1
+        GATTONE, // 2
+        GASTON,  // 3
+        IKE,     // 4
+        KERITH,  // 5
+        LYNN,    // 6
+        RHINA,   // 7
+        ULDON,   // 8
     }
 }
